@@ -204,3 +204,52 @@ fetch("buses.json")
   .catch(error => {
     console.log("Error loading bus data:", error);
   });
+
+
+
+
+
+const newBuses = [
+  {
+    busNumber: "4A",
+    from: "Kattumannarkoil",
+    to: "Chidambaram",
+    type: "Government",
+    time: "06:00 AM"
+  },
+  {
+    busNumber: "4B",
+    from: "Kattumannarkoil",
+    to: "Chidambaram",
+    type: "Government",
+    time: "07:00 AM"
+  },
+  {
+    busNumber: "4C",
+    from: "Kattumannarkoil",
+    to: "Chidambaram",
+    type: "Government",
+    time: "08:00 AM"
+  },
+  {
+    busNumber: "4D",
+    from: "Kattumannarkoil",
+    to: "Chidambaram",
+    type: "Government",
+    time: "09:00 AM"
+  },
+  {
+    busNumber: "Arisakthi",
+    from: "Kattumannarkoil",
+    to: "Chidambaram",
+    type: "Private",
+    time: "09:45 AM"
+  },
+  {
+    busNumber: "TMT",
+    from: "Kattumannarkoil",
+    to: "Chidambaram",
+    type: "Private",
+    time: "08:45 AM"
+  }
+];
