@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusTrack - Tamil Nadu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+    <header>
+        <h1>🚌 BusTrack</h1>
+        <p>Tamil Nadu Bus Route Finder</p>
+    </header>
+
+    <main>
+        <h2>Find Your Bus</h2>
+        <p>Search buses across Tamil Nadu</p>
+
+        <input type="text" id="source"
+        placeholder="Enter starting location">
+
+        <input type="text" id="destination"
+        placeholder="Enter destination">
+
+        <button onclick="searchBus()">Search Bus</button>
+
+        <div id="result"></div>
+        <h2>Bus Route Map</h2>
+
+<div id="map"></div>
+    </main>
+
+    <footer>
+        <p>© 2026 BusTrack | Tamil Nadu</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

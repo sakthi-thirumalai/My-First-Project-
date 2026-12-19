@@ -1,0 +1,189 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5ff;
+    color: #1e293b;
+}
+
+/* HEADER */
+header {
+    background-color: #0754b8;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* MAIN SECTION */
+main {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+    color: #0754b8;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+main p {
+    margin-bottom: 25px;
+    color: #64748b;
+}
+
+/* INPUT BOXES */
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0754b8;
+}
+
+/* SEARCH BUTTON */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    background-color: #0754b8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #063d88;
+}
+
+/* RESULT SECTION */
+#result {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    main {
+        margin: 25px 15px;
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BUS SEARCH RESULT CARDS */
+
+#result {
+    margin-top: 30px;
+    text-align: left;
+}
+
+#result h3 {
+    color: #0754b8;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.bus-card {
+    background-color: #ffffff;
+    border: 1px solid #dbeafe;
+    border-left: 5px solid #0754b8;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.bus-card h3 {
+    color: #0754b8;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.bus-card p {
+    color: #334155;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.bus-card p:last-child {
+    color: #15803d;
+    font-weight: bold;
+}
+
+
+
+
+/* TAMIL NADU BUS ROUTE MAP */
+
+#map {
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 2px solid #dbeafe;
+    z-index: 1;
+}
+
+@media (max-width: 600px) {
+    #map {
+        height: 300px;
+    }
+}

@@ -1,0 +1,21 @@
+
+[
+  {
+    "busNumber": "TN58N5678",
+    "busType": "Government Express",
+    "from": "Madurai",
+    "to": "Coimbatore",
+    "departure": "09:30 AM",
+    "arrival": "02:30 PM",
+    "fare": 180
+  },
+  {
+    "busNumber": "TN38N1234",
+    "busType": "Government Express",
+    "from": "Coimbatore",
+    "to": "Madurai",
+    "departure": "10:00 AM",
+    "arrival": "03:00 PM",
+    "fare": 190
+  }
+]
